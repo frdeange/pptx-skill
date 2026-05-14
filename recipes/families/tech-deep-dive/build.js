@@ -50,7 +50,7 @@ async function main() {
     right: { heading: "Why this matters", bullets: d.context.why },
   });
 
-  processFlow(pres, theme, {
+  await processFlow(pres, theme, {
     title: d.architecture.title || "Architecture",
     steps: d.architecture.steps,
   });
@@ -61,7 +61,7 @@ async function main() {
     chart: d.perf.chart,
   });
 
-  kpiRow(pres, theme, {
+  await kpiRow(pres, theme, {
     title: d.numbers.title || "By the numbers",
     stats: d.numbers.stats,
   });

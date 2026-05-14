@@ -57,12 +57,12 @@ async function main() {
     right: { heading: "What was at stake",  bullets: d.context.stakes },
   });
 
-  processFlow(pres, theme, {
+  await processFlow(pres, theme, {
     title: d.approach.title || "Our approach",
     steps: d.approach.steps,
   });
 
-  kpiRow(pres, theme, {
+  await kpiRow(pres, theme, {
     title: d.results.title || "Outcomes",
     stats: d.results.stats,
   });

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "microsoft-architecture",
+  "name": "Microsoft Architecture",
+  "source": "Derived from Microsoft Learn architecture diagram style (https://learn.microsoft.com/azure/architecture/)",
+  "best_for": ["architecture-diagrams", "technical-design", "solution-overview"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "FFFFFF",
+    "foreground": "242424",
+    "primary": "0078D4",
+    "secondary": "005A9E",
+    "accent": "00A656",
+    "support": "737373",
+    "muted": "F5F5F5",
+    "subtle_text": "605E5C",
+    "scheme": {
+      "dk1": "242424",
+      "lt1": "FFFFFF",
+      "dk2": "005A9E",
+      "lt2": "F5F5F5",
+      "accent1": "0078D4",
+      "accent2": "005A9E",
+      "accent3": "00A656",
+      "accent4": "737373",
+      "accent5": "605E5C",
+      "accent6": "E5E5E5"
+    }
+  },
+  "fonts": {
+    "heading": "Segoe UI Semibold",
+    "body": "Segoe UI",
+    "display": "Segoe UI Semibold",
+    "mono": "Cascadia Mono"
+  },
+  "type_scale": {
+    "display_pt": 44,
+    "title_pt": 28,
+    "section_pt": 18,
+    "body_pt": 12,
+    "caption_pt": 10,
+    "stat_pt": 56
+  },
+  "spacing": {
+    "margin_in": 0.5,
+    "gap_in": 0.25,
+    "card_radius_in": 0.04,
+    "block_y_in": 1.0
+  },
+  "motif": "clean-divider",
+  "motif_options": {
+    "card_fill": "FFFFFF",
+    "card_border": "E5E5E5",
+    "card_shadow_opacity": 0.05,
+    "section_accent_line": "0078D4",
+    "divider_color": "E5E5E5"
+  },
+  "modes": { "dark": false }
+}

@@ -48,9 +48,10 @@ async function main() {
   });
 
   // single oversized hero word
-  statCallout(pres, theme, {
+  await statCallout(pres, theme, {
     value: d.tease.value,
     label: d.tease.label,
+    icon: d.tease.icon,
   });
 
   splitHero(pres, theme, {
@@ -60,17 +61,18 @@ async function main() {
     accentBlock: d.reveal.stat || null,
   });
 
-  threeCards(pres, theme, {
+  await threeCards(pres, theme, {
     title: d.features.title,
     cards: d.features.cards,
   });
 
   if (d.quote) imageQuote(pres, theme, d.quote);
 
-  statCallout(pres, theme, {
+  await statCallout(pres, theme, {
     value: d.bigNumber.value,
     label: d.bigNumber.label,
     sublabel: d.bigNumber.sublabel,
+    icon: d.bigNumber.icon,
   });
 
   summary(pres, theme, {

@@ -25,6 +25,7 @@ themes\
   microsoft-azure.json             Foundry / Azure 2023
   microsoft-fabric.json            FabCon 2026 (navy + gold)
   microsoft-collaboration.json     Copilot / Agent Framework
+  microsoft-architecture.json      Microsoft Learn architecture-diagram style (NEW)
   mckinsey.json                    Consulting Navy
   deloitte.json                    Advisory Green
   ir-classic.json                  Investor Relations (cream + navy + gold)
@@ -32,19 +33,25 @@ themes\
   modern-saas.json                 Light, vibrant accent (SaaS / developer)
   README.md
 
+assets\
+  azure-icons\                     95 official Microsoft Azure service SVGs + manifest + license
+
 recipes\
   README.md
   lib\
-    style_apply.js                 Theme -> PptxGenJS helpers (titles, stats, cards, motifs)
+    style_apply.js                 Theme -> PptxGenJS helpers (titles, stats, cards, motifs, icons)
     pptx_factory.js                createPresentation({themePath,...}) boilerplate
-  layouts\                         (13 single-slide layouts)
+    icon_render.js                 Async Lucide + Azure SVG -> PNG (cached, base64 data URLs)
+    icon_keywords.js               Keyword-based icon inference (auto-icon for KPIs, cards, steps)
+  layouts\                         (14 single-slide layouts)
     title-message.js  agenda.js   two-column.js   three-cards.js
     kpi-row.js        timeline.js  comparison.js  image-quote.js
     chart-focus.js    process-flow.js  stat-callout.js  split-hero.js
-    summary.js
-  families\                        (8 multi-slide deck builders)
+    summary.js        azure-architecture.js
+  families\                        (9 multi-slide deck builders)
     pitch-deck\        product-keynote\   case-study\       roadmap\
     conference-talk\   all-hands\         tech-deep-dive\   finance\
+    azure-solution\
 
 scripts\
   office\
@@ -54,6 +61,8 @@ scripts\
     pack.py                        Repack an unpacked folder to .pptx
     add_slide.py                   Duplicate slide / instantiate from layout
     clean.py                       Remove orphan slides/media/rels
+  azure\
+    download_icons.ps1             Refresh Azure icon set from official V21 zip
   style\
     style_profiles.json            Conservative / balanced / creative presets
     style_planner.py               Deterministic style planning (CLI)
@@ -164,8 +173,23 @@ python scripts\qa\run_qa.py --input deck.pptx --out-dir qa-out `
 | `all-hands` | `microsoft-collaboration` | Internal monthly update |
 | `tech-deep-dive` | `microsoft-azure` | Architecture / engineering deep dive |
 | `finance` | `ir-classic` | KPI + waterfall + comp table + sensitivity |
+| `azure-solution` | `microsoft-architecture` | Solution overview with a Microsoft Learn-style architecture diagram |
 
 Every family accepts `--theme <id>` to swap design completely without changing content.
+
+### Icons & Azure architecture diagrams (v1.1+)
+
+Layouts that used to be text-only now render icons automatically:
+
+- **Auto-inference.** `kpi-row`, `three-cards`, `stat-callout`, `process-flow`, and `agenda` infer an icon from the label/title (`"Revenue"` → dollar-sign, `"Security"` → shield, `"Users"` → users, etc.) — no extra work needed.
+- **Explicit override.** Set `icon: "rocket"` (any [Lucide](https://lucide.dev) name) or `icon: "azure:cosmos-db"` (any service in `assets/azure-icons/manifest.json`) to pin a specific icon.
+- **Opt-out.** Set `icon: null` to suppress.
+
+For Microsoft Learn–style architecture diagrams, use the new `azure-architecture` layout (95 official Azure service SVGs ship with the skill). See [`guides/azure-architecture.md`](guides/azure-architecture.md) for the spec + service catalog, or run `azure-solution` for a complete worked example.
+
+```powershell
+node recipes\families\azure-solution\build.js --theme microsoft-architecture --out azure-deck.pptx
+```
 
 ---
 
@@ -174,6 +198,7 @@ Every family accepts `--theme <id>` to swap design completely without changing c
 - New to the skill → `SKILL.md`
 - Themes catalog → `themes\README.md`
 - Recipes (layouts + families) → `recipes\README.md`
+- Azure architecture diagrams → `guides\azure-architecture.md`
 - Avoiding the "AI deck look" → `guides\anti-monotony.md`
 - Designing visuals → `guides\design.md`
 - Code recipes (PptxGenJS) → `guides\creating.md`
@@ -189,9 +214,13 @@ Inspired by Anthropic's [`pptx` skill](https://github.com/anthropics/skills/tree
 
 - Replaces LibreOffice / OpenOffice with **Microsoft PowerPoint COM** — no extra rendering tools needed if you already have PowerPoint.
 - Adds **anti-monotony** mechanics (profiles, motifs, layout-variation rules) to defeat the "AI-clone deck" look.
-- Ships a catalog of **8 themes** and **8 family recipes** for one-command deck generation.
+- Adds an **icon system** (Lucide + 95 official Microsoft Azure service icons) so every layout can show meaningful visuals without manual asset wrangling.
+- Adds an **Azure architecture diagram layout** that produces decks visually indistinguishable from Microsoft Learn architecture pages.
+- Ships a catalog of **9 themes** and **9 family recipes** for one-command deck generation.
 
 The `microsoft-*` themes were derived by reading publicly visible design tokens (colors, fonts, spacing) from publicly accessible Microsoft event decks. No proprietary imagery, slide content, or layout XML was copied. The source `.pptx` files used for derivation are **not** included in this repository — see [`references/README.md`](references/README.md) if you want to derive your own themes.
+
+Azure service icons are © Microsoft Corporation, distributed under the [Microsoft icon terms](assets/azure-icons/LICENSE.md). The icons may be used in architectural diagrams, training materials, and documentation; they may not be modified or used to represent your own products / services.
 
 ---
 

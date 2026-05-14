@@ -11,7 +11,8 @@
   },
   "tease": {
     "value": "Hello.",
-    "label": "Three years. One ambition. One product."
+    "label": "Three years. One ambition. One product.",
+    "icon": "rocket"
   },
   "reveal": {
     "title": "Meet Halo.",
@@ -21,9 +22,9 @@
   "features": {
     "title": "Three breakthroughs",
     "cards": [
-      { "title": "All-day", "body": "72-hour battery on a single charge. Real-world conditions, not lab specs." },
-      { "title": "On-device", "body": "Voice, vitals, and intent — all processed locally. Privacy is not a setting." },
-      { "title": "Open", "body": "Works with every major phone OS. No lock-in. No tax." }
+      { "title": "All-day", "body": "72-hour battery on a single charge. Real-world conditions, not lab specs.", "icon": "battery-charging" },
+      { "title": "On-device", "body": "Voice, vitals, and intent — all processed locally. Privacy is not a setting.", "icon": "lock" },
+      { "title": "Open", "body": "Works with every major phone OS. No lock-in. No tax.", "icon": "globe" }
     ]
   },
   "quote": {
@@ -34,7 +35,8 @@
   "bigNumber": {
     "value": "$249",
     "label": "Starts at",
-    "sublabel": "Ships globally in 31 days."
+    "sublabel": "Ships globally in 31 days.",
+    "icon": "dollar-sign"
   },
   "closing": {
     "title": "Why this. Why now.",

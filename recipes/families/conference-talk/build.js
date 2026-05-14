@@ -43,9 +43,9 @@ async function main() {
   });
 
   // 4–6 single-idea slides
-  (d.beats || []).forEach((b) => {
+  for (const b of (d.beats || [])) {
     if (b.kind === "stat") {
-      statCallout(pres, theme, b);
+      await statCallout(pres, theme, b);
     } else if (b.kind === "quote") {
       imageQuote(pres, theme, b);
     } else {
@@ -56,7 +56,7 @@ async function main() {
         accentBlock: b.accentBlock || null,
       });
     }
-  });
+  }
 
   summary(pres, theme, {
     title: d.closing.title || "Take this away",

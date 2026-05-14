@@ -44,11 +44,11 @@ async function main() {
     subtitle: d.cover.subtitle,
   });
 
-  agenda(pres, theme, { title: "What we'll cover", items: d.agenda });
+  await agenda(pres, theme, { title: "What we'll cover", items: d.agenda });
 
-  kpiRow(pres, theme, { title: d.kpis.title || "By the numbers", stats: d.kpis.stats });
+  await kpiRow(pres, theme, { title: d.kpis.title || "By the numbers", stats: d.kpis.stats });
 
-  threeCards(pres, theme, { title: d.shoutouts.title || "Shout-outs", cards: d.shoutouts.cards });
+  await threeCards(pres, theme, { title: d.shoutouts.title || "Shout-outs", cards: d.shoutouts.cards });
 
   timeline(pres, theme, { title: d.milestones.title || "What shipped", phases: d.milestones.phases });
 

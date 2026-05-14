@@ -30,19 +30,19 @@
   "approach": {
     "title": "Six-month rollout",
     "steps": [
-      { "label": "Diagnose",  "body": "Two-week deep-dive at three pilot plants." },
-      { "label": "Standardize", "body": "Single waste taxonomy across all lines." },
-      { "label": "Instrument", "body": "Live KPI dashboards at the line and plant level." },
-      { "label": "Operate",    "body": "Daily 10-minute huddles + monthly variance walks." }
+      { "label": "Diagnose",  "body": "Two-week deep-dive at three pilot plants.", "icon": "search" },
+      { "label": "Standardize", "body": "Single waste taxonomy across all lines.", "icon": "scale" },
+      { "label": "Instrument", "body": "Live KPI dashboards at the line and plant level.", "icon": "bar-chart-3" },
+      { "label": "Operate",    "body": "Daily 10-minute huddles + monthly variance walks.", "icon": "workflow" }
     ]
   },
   "results": {
     "title": "Six-month outcomes",
     "stats": [
-      { "value": "-41%", "label": "Waste",           "sublabel": "vs. baseline" },
-      { "value": "+3.2pt", "label": "Gross margin",    "sublabel": "Year over year" },
-      { "value": "18→18", "label": "Plants live",     "sublabel": "Full rollout in 6 months" },
-      { "value": "$19M",  "label": "Annualized savings", "sublabel": "Year 1 run-rate" }
+      { "value": "-41%", "label": "Waste",           "sublabel": "vs. baseline", "icon": "trending-down" },
+      { "value": "+3.2pt", "label": "Gross margin",    "sublabel": "Year over year", "icon": "dollar-sign" },
+      { "value": "18→18", "label": "Plants live",     "sublabel": "Full rollout in 6 months", "icon": "factory" },
+      { "value": "$19M",  "label": "Annualized savings", "sublabel": "Year 1 run-rate", "icon": "dollar-sign" }
     ]
   },
   "quote": {

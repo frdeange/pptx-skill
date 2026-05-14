@@ -1,7 +1,7 @@
 {
   "name": "pptx-skill",
-  "version": "1.0.0",
-  "description": "GitHub Copilot CLI skill for building professional PowerPoint decks with controlled variation. Uses Microsoft PowerPoint COM (Windows) for rendering and QA — no LibreOffice required.",
+  "version": "1.1.0",
+  "description": "GitHub Copilot CLI skill for building professional PowerPoint decks with controlled variation, Lucide + official Azure icons, and Microsoft Learn-style architecture diagrams. Uses PowerPoint COM (Windows) for rendering and QA — no LibreOffice required.",
   "license": "MIT",
   "author": "frdeange",
   "private": true,
@@ -21,9 +21,15 @@
     "powerpoint",
     "presentation",
     "deck",
-    "pptxgenjs"
+    "pptxgenjs",
+    "azure",
+    "architecture-diagram",
+    "lucide",
+    "icons"
   ],
   "dependencies": {
-    "pptxgenjs": "^4.0.1"
+    "lucide": "^1.16.0",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.34.5"
   }
 }

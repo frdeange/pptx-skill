@@ -275,7 +275,7 @@ async function main() {
     subtitle: d.cover.subtitle,
   });
 
-  kpiRow(pres, theme, {
+  await kpiRow(pres, theme, {
     title: d.headline.title || "Headline numbers",
     stats: d.headline.stats,
   });

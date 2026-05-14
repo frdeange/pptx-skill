@@ -12,10 +12,10 @@
   "headline": {
     "title": "Headline numbers",
     "stats": [
-      { "value": "$184M", "label": "Revenue", "sublabel": "+22% YoY" },
-      { "value": "78.4%", "label": "Gross margin", "sublabel": "+1.6pt YoY" },
-      { "value": "$31M",  "label": "Adj. EBITDA", "sublabel": "Best quarter ever" },
-      { "value": "131%",  "label": "Net retention", "sublabel": "Expansion-led" }
+      { "value": "$184M", "label": "Revenue", "sublabel": "+22% YoY", "icon": "dollar-sign" },
+      { "value": "78.4%", "label": "Gross margin", "sublabel": "+1.6pt YoY", "icon": "pie-chart" },
+      { "value": "$31M",  "label": "Adj. EBITDA", "sublabel": "Best quarter ever", "icon": "dollar-sign" },
+      { "value": "131%",  "label": "Net retention", "sublabel": "Expansion-led", "icon": "repeat" }
     ]
   },
   "bridge": {

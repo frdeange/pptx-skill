@@ -83,6 +83,12 @@ A motif is a small visual signature you repeat across the deck (with variation).
 
 Pick **one** and commit. Don't use four motifs in one deck.
 
+### Icon system
+
+Rich layouts support an `icon` field on cards, KPIs, agenda items, process steps, and stat callouts. Use a Lucide name like `"rocket"`, an Azure service shortcut like `"azure:cosmos-db"`, or an object such as `{ "src": "lucide", "name": "shield" }`; set `icon: null` to opt out.
+
+When `icon` is omitted, layouts infer a sensible Lucide icon from the title or label (for example, revenue uses a dollar sign, users uses a people icon, and security/audit content uses shield or eye motifs). Theme colors drive the icon tint, so keep labels descriptive and add explicit hints only where brand or product meaning matters.
+
 ---
 
 ## 4. Pick layouts

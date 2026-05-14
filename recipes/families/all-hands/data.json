@@ -10,27 +10,27 @@
     "subtitle": "A quick look at what shipped, what's next, and a few people to celebrate."
   },
   "agenda": [
-    { "label": "The numbers",   "time": "5 min" },
-    { "label": "Shout-outs",    "time": "10 min" },
-    { "label": "What shipped",  "time": "10 min" },
-    { "label": "What's next",   "time": "10 min" },
-    { "label": "Q&A",           "time": "15 min" }
+    { "label": "The numbers",   "time": "5 min", "icon": "bar-chart-3" },
+    { "label": "Shout-outs",    "time": "10 min", "icon": "star" },
+    { "label": "What shipped",  "time": "10 min", "icon": "rocket" },
+    { "label": "What's next",   "time": "10 min", "icon": "calendar" },
+    { "label": "Q&A",           "time": "15 min", "icon": "message-circle" }
   ],
   "kpis": {
     "title": "By the numbers",
     "stats": [
-      { "value": "+12%",  "label": "Net new ARR",     "sublabel": "vs. last month" },
-      { "value": "97.3%", "label": "Uptime",          "sublabel": "Trailing 30 days" },
-      { "value": "8",     "label": "New teammates",   "sublabel": "Welcome on board" },
-      { "value": "131",   "label": "PRs merged",      "sublabel": "Across the org" }
+      { "value": "+12%",  "label": "Net new ARR",     "sublabel": "vs. last month", "icon": "dollar-sign" },
+      { "value": "97.3%", "label": "Uptime",          "sublabel": "Trailing 30 days", "icon": "shield" },
+      { "value": "8",     "label": "New teammates",   "sublabel": "Welcome on board", "icon": "users" },
+      { "value": "131",   "label": "PRs merged",      "sublabel": "Across the org", "icon": "git-branch" }
     ]
   },
   "shoutouts": {
     "title": "Shout-outs",
     "cards": [
-      { "title": "Maya · Eng", "body": "Quietly carried the incident response upgrade across the line." },
-      { "title": "Diego · CX", "body": "Turned a churn risk into a $480K expansion in two weeks." },
-      { "title": "Priya · Ops", "body": "Saved the team ~6 hours/week with the new onboarding script." }
+      { "title": "Maya · Eng", "body": "Quietly carried the incident response upgrade across the line.", "icon": "code" },
+      { "title": "Diego · CX", "body": "Turned a churn risk into a $480K expansion in two weeks.", "icon": "users" },
+      { "title": "Priya · Ops", "body": "Saved the team ~6 hours/week with the new onboarding script.", "icon": "settings-2" }
     ]
   },
   "milestones": {

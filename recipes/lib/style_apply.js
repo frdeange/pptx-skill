@@ -202,6 +202,43 @@ function addTitleAccentLine(slide, pres, theme, y = 1.2) {
   });
 }
 
+/**
+ * Add a pre-rendered icon (data URL or path) to a slide.
+ * Use the icon_render module to obtain the data URL asynchronously, then
+ * pass it here. This keeps layouts free of any async dependency in the
+ * shape API itself.
+ *
+ *   const { renderLucide } = require("../lib/icon_render");
+ *   const url = await renderLucide("rocket", { color: theme.colors.primary });
+ *   S.applyIcon(slide, url, x, y, 0.6);
+ */
+function applyIcon(slide, iconData, x, y, sizeIn = 0.6, opts = {}) {
+  if (!iconData) return;
+  slide.addImage({
+    data: iconData.startsWith && iconData.startsWith("data:") ? iconData : undefined,
+    path: iconData.startsWith && iconData.startsWith("data:") ? undefined : iconData,
+    x, y, w: sizeIn, h: sizeIn,
+    ...opts,
+  });
+}
+
+/**
+ * Draw a colored circle behind an icon (the "icon in chip" motif used in
+ * the Microsoft Learn architecture style and in many corporate decks).
+ */
+function applyIconChip(slide, pres, iconData, x, y, sizeIn, theme, opts = {}) {
+  const chipFill = opts.chipFill || theme.colors.background;
+  const chipBorder = opts.chipBorder || (theme.motif_options && theme.motif_options.card_border) || "E5E5E5";
+  slide.addShape(pres.shapes.OVAL, {
+    x, y, w: sizeIn, h: sizeIn,
+    fill: { color: chipFill }, line: { color: chipBorder, width: 1 },
+  });
+  if (iconData) {
+    const pad = sizeIn * 0.18;
+    applyIcon(slide, iconData, x + pad, y + pad, sizeIn - pad * 2);
+  }
+}
+
 module.exports = {
   loadTheme,
   setupPresentation,
@@ -215,4 +252,6 @@ module.exports = {
   applyCard,
   applyMotif,
   addTitleAccentLine,
+  applyIcon,
+  applyIconChip,
 };

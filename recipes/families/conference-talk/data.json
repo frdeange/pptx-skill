@@ -10,7 +10,7 @@
     "subtitle": "What I learned from killing our biggest deploy in 2025."
   },
   "beats": [
-    { "kind": "stat", "value": "37 minutes", "label": "Mean time to detect", "sublabel": "Before we changed anything." },
+    { "kind": "stat", "value": "37 minutes", "label": "Mean time to detect", "sublabel": "Before we changed anything.", "icon": "clock" },
     {
       "kind": "split",
       "eyebrow": "The moment",
@@ -18,7 +18,7 @@
       "body": "The faster you ship, the more your detection budget has to shrink with you. We hadn't done that work.",
       "accentBlock": { "value": "3 days", "label": "Full recovery" }
     },
-    { "kind": "stat", "value": "2 minutes", "label": "Mean time to detect", "sublabel": "After we changed everything." },
+    { "kind": "stat", "value": "2 minutes", "label": "Mean time to detect", "sublabel": "After we changed everything.", "icon": "zap" },
     {
       "kind": "quote",
       "quote": "Speed without observability is just confidence with a delayed bill.",

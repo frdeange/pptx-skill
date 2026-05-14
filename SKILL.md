@@ -20,6 +20,7 @@ This skill replaces LibreOffice-based rendering with **Microsoft PowerPoint COM 
 | Edit / build from a template | Read [guides/editing.md](guides/editing.md) |
 | Pick a design direction | Read [guides/design.md](guides/design.md) (catalog: `themes\`) |
 | Avoid the "AI-clone deck" look | Read [guides/anti-monotony.md](guides/anti-monotony.md) |
+| Build an Azure architecture diagram | Read [guides/azure-architecture.md](guides/azure-architecture.md) |
 | Run QA (content + visual via PowerPoint) | Read [guides/qa.md](guides/qa.md) |
 | Render PPTX → PDF/PNG via PowerPoint | Read [guides/powerpoint-com.md](guides/powerpoint-com.md) |
 | Build a full deck from a recipe | Use `recipes\families\<family>\build.js` (see [recipes README](recipes/README.md)) |
@@ -29,9 +30,11 @@ This skill replaces LibreOffice-based rendering with **Microsoft PowerPoint COM 
 ## Setup (run once)
 
 ```powershell
-pip install pywin32 "markitdown[pptx]" Pillow
-npm install -g pptxgenjs react react-dom react-icons sharp
+pip install pywin32 "markitdown[pptx]" Pillow defusedxml
+npm install
 ```
+
+This installs `pptxgenjs`, `lucide` (icon library), and `sharp` (SVG → PNG rasterizer for the icon system).
 
 Microsoft PowerPoint desktop must be installed (any modern version). Then validate the environment:
 
@@ -52,7 +55,7 @@ Use this loop for any non-trivial deck:
    - `balanced` — default internal/external decks
    - `creative` — launch, marketing, keynote
 2. **Pick a theme** from `themes\` (see [themes README](themes/README.md)):
-   - `microsoft-azure`, `microsoft-fabric`, `microsoft-collaboration` — Microsoft-derived
+   - `microsoft-azure`, `microsoft-fabric`, `microsoft-collaboration`, `microsoft-architecture` — Microsoft-derived
    - `mckinsey`, `deloitte`, `ir-classic` — consulting/finance
    - `premium-keynote`, `modern-saas` — launch/SaaS
 3. **Pick a recipe** family from `recipes\families\` or compose individual layouts from `recipes\layouts\`. The same content + recipe + different theme produces visually distinct decks.
@@ -90,7 +93,9 @@ These are deliberately opinionated. For depth, read [guides/design.md](guides/de
 - **Use dominance, not equality.** One color ~60% weight; one supporting tone; one sharp accent.
 - **Vary layout rhythm.** Mix titles, two-column, KPI rows, image-quote, timeline, cards, comparison.
 - **Add a visual element on every slide** (image, icon, chart, shape). Text-only slides are forgettable.
+  - Icons are now auto-rendered on `kpi-row`, `three-cards`, `stat-callout`, `process-flow`, and `agenda`. Override with `icon: "rocket"` (Lucide name) or `icon: "azure:cosmos-db"` (Azure service); pass `icon: null` to suppress.
 - **Bold all titles, section headers, and inline labels.** Use real weight (700+), not faux bold.
+- **For technical / solution decks**, use the `azure-architecture` layout to draw architecture diagrams with official Microsoft Azure icons in the Microsoft Learn style (see [guides/azure-architecture.md](guides/azure-architecture.md)).
 
 ### Don't
 - **Don't repeat the same layout** more than the profile allows (`max_repeat_layout` in `style_profiles.json`).
@@ -122,11 +127,15 @@ All scripts are Windows-native and use PowerPoint (not LibreOffice).
 | `scripts\style\motifs.json` | Motif catalog (icon-in-circle, side stripe, etc.) |
 | `scripts\qa\run_qa.py` | Content + render QA, writes `qa-report.json` |
 | `scripts\validate\validate_layout.py` | Pre-render geometry validator (overflow/overlap, severity tiers) |
-| `recipes\lib\style_apply.js` | Theme → PptxGenJS helpers (titles, stats, cards, motifs) |
+| `scripts\azure\download_icons.ps1` | Refresh the bundled Azure icon set from the official V21 zip |
+| `recipes\lib\style_apply.js` | Theme → PptxGenJS helpers (titles, stats, cards, motifs, icons) |
 | `recipes\lib\pptx_factory.js` | `createPresentation({themePath, ...})` boilerplate |
-| `recipes\layouts\*.js` | 13 single-slide layout recipes (title-message, agenda, kpi-row, timeline, comparison, image-quote, chart-focus, process-flow, stat-callout, split-hero, three-cards, two-column, summary) |
-| `recipes\families\*\build.js` | 8 multi-slide deck builders (pitch-deck, product-keynote, case-study, roadmap, conference-talk, all-hands, tech-deep-dive, finance) |
-| `themes\*.json` | 8 named theme JSONs (Microsoft Azure/Fabric/Collaboration, McKinsey, Deloitte, IR Classic, Premium Keynote, Modern SaaS) |
+| `recipes\lib\icon_render.js` | Async Lucide + Azure SVG → PNG (cached, base64 data URLs) |
+| `recipes\lib\icon_keywords.js` | Keyword-based auto-icon inference for KPIs, cards, steps, agenda items |
+| `recipes\layouts\*.js` | 14 single-slide layout recipes (title-message, agenda, kpi-row, timeline, comparison, image-quote, chart-focus, process-flow, stat-callout, split-hero, three-cards, two-column, summary, azure-architecture) |
+| `recipes\families\*\build.js` | 9 multi-slide deck builders (pitch-deck, product-keynote, case-study, roadmap, conference-talk, all-hands, tech-deep-dive, finance, azure-solution) |
+| `themes\*.json` | 9 named theme JSONs (Microsoft Azure/Fabric/Collaboration/Architecture, McKinsey, Deloitte, IR Classic, Premium Keynote, Modern SaaS) |
+| `assets\azure-icons\` | 95 official Microsoft Azure service SVGs + manifest + license |
 
 ---
 

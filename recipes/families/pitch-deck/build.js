@@ -67,21 +67,22 @@ async function main() {
   });
 
   // 4. Market
-  statCallout(pres, theme, {
+  await statCallout(pres, theme, {
     value: d.market.value,
     label: d.market.label,
     sublabel: d.market.sublabel,
     source: d.market.source,
+    icon: d.market.icon,
   });
 
   // 5. Product (three pillars)
-  threeCards(pres, theme, {
+  await threeCards(pres, theme, {
     title: d.product.title || "Product",
     cards: d.product.pillars,
   });
 
   // 6. Traction (KPIs)
-  kpiRow(pres, theme, {
+  await kpiRow(pres, theme, {
     title: d.traction.title || "Traction",
     stats: d.traction.stats,
   });

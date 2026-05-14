@@ -49,12 +49,12 @@ async function main() {
   });
 
   // Per-quarter deep dive (one slide each)
-  (d.quarters || []).forEach((q) => {
-    threeCards(pres, theme, {
+  for (const q of (d.quarters || [])) {
+    await threeCards(pres, theme, {
       title: q.title,
       cards: q.themes,
     });
-  });
+  }
 
   // Dependencies and risks
   twoColumn(pres, theme, {

@@ -25,11 +25,11 @@
   "architecture": {
     "title": "Architecture",
     "steps": [
-      { "label": "Ingress",   "body": "OpenAI-compatible API surface." },
-      { "label": "Scorer",    "body": "Lightweight quality predictor, 8ms p99." },
-      { "label": "Policy",    "body": "Tenant-scoped routing rules and budgets." },
-      { "label": "Dispatch",  "body": "Provider clients with circuit breakers." },
-      { "label": "Telemetry", "body": "Per-request quality, cost, latency log." }
+      { "label": "Ingress",   "body": "OpenAI-compatible API surface.", "icon": "network" },
+      { "label": "Scorer",    "body": "Lightweight quality predictor, 8ms p99.", "icon": "bar-chart-3" },
+      { "label": "Policy",    "body": "Tenant-scoped routing rules and budgets.", "icon": "shield" },
+      { "label": "Dispatch",  "body": "Provider clients with circuit breakers.", "icon": "send" },
+      { "label": "Telemetry", "body": "Per-request quality, cost, latency log.", "icon": "database" }
     ]
   },
   "perf": {
@@ -49,10 +49,10 @@
   "numbers": {
     "title": "By the numbers",
     "stats": [
-      { "value": "-43%", "label": "p50 latency",   "sublabel": "vs. naïve proxy" },
-      { "value": "8ms",  "label": "Scorer p99",     "sublabel": "Hot path overhead" },
-      { "value": "5",    "label": "Providers live", "sublabel": "Hot-swappable" },
-      { "value": "62%",  "label": "Cost reduction", "sublabel": "Per workload median" }
+      { "value": "-43%", "label": "p50 latency",   "sublabel": "vs. naïve proxy", "icon": "zap" },
+      { "value": "8ms",  "label": "Scorer p99",     "sublabel": "Hot path overhead", "icon": "bar-chart-3" },
+      { "value": "5",    "label": "Providers live", "sublabel": "Hot-swappable", "icon": "network" },
+      { "value": "62%",  "label": "Cost reduction", "sublabel": "Per workload median", "icon": "dollar-sign" }
     ]
   },
   "tradeoffs": {

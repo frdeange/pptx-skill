@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "Customer call insights pipeline",
+    "author": "Microsoft",
+    "company": "Microsoft",
+    "eyebrow": "Azure Solution Architecture"
+  },
+  "cover": {
+    "title": "Customer call insights pipeline",
+    "subtitle": "A Microsoft Learn-style architecture deck for turning audio and transcript data into searchable insights, topics, and agent-assisted exploration.",
+    "footnote": "Built with official Azure service icons and the Microsoft Architecture theme"
+  },
+  "problem": {
+    "eyebrow": "Problem / Context",
+    "title": "Thousands of calls contain signals teams cannot easily find",
+    "body": "Contact-center audio, transcripts, extracted entities, and chat history live in separate stores. Operations leaders need a trusted pipeline that converts unstructured conversations into governed, searchable business insights.",
+    "accentBlock": {
+      "value": "9 steps",
+      "label": "From source call data to a web experience and agent memory"
+    }
+  },
+  "overview": {
+    "title": "Solution overview",
+    "left": {
+      "heading": "What it is",
+      "bullets": [
+        "A serverless ingestion path for call audio and transcript synchronization.",
+        "AI enrichment that extracts entities and vectorizes transcripts for semantic retrieval.",
+        "A web front end and orchestration layer for users to explore call insights."
+      ]
+    },
+    "right": {
+      "heading": "Why it works",
+      "bullets": [
+        "Official Azure services keep the architecture supportable and familiar.",
+        "Separation of storage, enrichment, indexing, and orchestration keeps each layer scalable.",
+        "Cosmos DB stores conversational memory while Azure SQL stores structured outputs."
+      ]
+    }
+  },
+  "architecture": {
+    "title": "Customer call insights architecture",
+    "groups": [
+      { "id": "pipeline", "label": "Process data pipeline", "x": 2.0, "y": 1.55, "w": 7.95, "h": 4.05 },
+      { "id": "foundry", "label": "Microsoft Foundry", "x": 6.45, "y": 1.85, "w": 3.35, "h": 2.45, "labelPosition": "top-center" },
+      { "id": "orchestration", "label": "Orchestration", "x": 9.85, "y": 2.45, "w": 2.75, "h": 2.45 }
+    ],
+    "nodes": [
+      { "id": "call-audio", "service": "storage-account", "label": "Call audio", "x": 1.0, "y": 2.2, "step": 1 },
+      { "id": "call-transcripts", "service": "storage-account", "label": "Call transcripts", "x": 1.0, "y": 4.75, "step": 1 },
+      { "id": "sync-data", "service": "function-app", "label": "Sync data", "x": 2.7, "y": 3.45, "step": 2 },
+      { "id": "storage-account", "service": "storage-account", "label": "Storage account", "subtitle": "Normalized call files", "x": 4.1, "y": 3.45, "step": 2 },
+      { "id": "content-understanding", "service": "form-recognizer", "label": "Content Understanding", "x": 5.5, "y": 2.4, "step": 3 },
+      { "id": "foundry-iq", "service": "cognitive-search", "label": "Foundry IQ", "subtitle": "Vectorized call transcripts", "x": 7.2, "y": 2.4, "step": 4 },
+      { "id": "azure-sql", "service": "azure-sql-database", "label": "Azure SQL", "subtitle": "Extracted entities", "x": 7.2, "y": 4.6, "step": 4 },
+      { "id": "foundry", "service": "ai-studio", "label": "Microsoft Foundry", "subtitle": "Topic modeling", "x": 8.9, "y": 3.45, "step": 5 },
+      { "id": "container-registry", "service": "container-registry", "label": "Container Registry", "x": 8.3, "y": 6.0 },
+      { "id": "app-service-1", "service": "app-service", "label": "App Service", "subtitle": "Containerized API", "x": 9.9, "y": 6.0 },
+      { "id": "web-frontend", "service": "browser", "label": "Web front end", "subtitle": "Explore call insights", "x": 11.85, "y": 2.05, "step": 8 },
+      { "id": "app-service-2", "service": "app-service", "label": "App Service", "subtitle": "Insights API", "x": 11.85, "y": 3.45, "step": 7 },
+      { "id": "agent-framework", "service": "bot-services", "label": "Agent Framework", "x": 10.55, "y": 3.45, "step": 7 },
+      { "id": "cosmos-db", "service": "cosmos-db", "label": "Azure Cosmos DB", "subtitle": "Chat history", "x": 11.85, "y": 5.75, "step": 9 }
+    ],
+    "edges": [
+      { "from": "call-audio", "to": "sync-data", "routing": "ortho" },
+      { "from": "call-transcripts", "to": "sync-data", "routing": "ortho" },
+      { "from": "sync-data", "to": "storage-account" },
+      { "from": "storage-account", "to": "content-understanding", "routing": "ortho" },
+      { "from": "content-understanding", "to": "foundry-iq", "label": "vectors" },
+      { "from": "content-understanding", "to": "azure-sql", "label": "entities", "routing": "ortho" },
+      { "from": "foundry-iq", "to": "foundry", "routing": "ortho" },
+      { "from": "azure-sql", "to": "foundry", "routing": "ortho" },
+      { "from": "foundry", "to": "agent-framework", "label": "topics" },
+      { "from": "agent-framework", "to": "app-service-2", "arrow": "<->", "label": "orchestrates" },
+      { "from": "app-service-2", "to": "web-frontend", "routing": "straight" },
+      { "from": "app-service-2", "to": "cosmos-db", "label": "chat", "routing": "straight" },
+      { "from": "agent-framework", "to": "cosmos-db", "label": "memory", "routing": "ortho" },
+      { "from": "container-registry", "to": "app-service-1", "arrow": "-->", "label": "image" },
+      { "from": "app-service-1", "to": "app-service-2", "arrow": "-->", "routing": "ortho" },
+      { "from": "azure-sql", "to": "app-service-2", "routing": "ortho" }
+    ],
+    "footer": { "showAzureLogo": true }
+  },
+  "components": {
+    "title": "Component deep-dive",
+    "cards": [
+      {
+        "title": "Ingest and normalize",
+        "body": "Function App synchronizes source audio and transcripts into a governed storage account, preserving raw artifacts and normalized files for downstream AI processing.",
+        "icon": "azure:function-app"
+      },
+      {
+        "title": "Enrich and index",
+        "body": "Document Intelligence, Azure AI Search, and Azure SQL convert conversations into entities, vectors, and queryable operational facts.",
+        "icon": "azure:cognitive-search"
+      },
+      {
+        "title": "Explore and remember",
+        "body": "App Service and Agent Framework power the web experience while Azure Cosmos DB keeps chat history and user context.",
+        "icon": "azure:cosmos-db"
+      }
+    ]
+  },
+  "dataFlow": {
+    "title": "Data flow",
+    "steps": [
+      { "label": "Synchronize", "body": "Call audio and transcripts land in Azure Storage." },
+      { "label": "Understand", "body": "AI extracts structured entities and topics." },
+      { "label": "Vectorize", "body": "Search indexes transcript chunks for retrieval." },
+      { "label": "Orchestrate", "body": "Agent and API layers combine context." },
+      { "label": "Explore", "body": "Users review insights in the web front end." }
+    ]
+  },
+  "operations": {
+    "title": "Security & operations",
+    "stats": [
+      { "value": "99.9%", "label": "API availability", "sublabel": "App Service zone-aware deployment target" },
+      { "value": "<5m", "label": "Freshness", "sublabel": "Expected sync-to-index latency for new calls" },
+      { "value": "RBAC", "label": "Access control", "sublabel": "Managed identities and least-privilege data access" },
+      { "value": "24x7", "label": "Monitoring", "sublabel": "Azure Monitor, alerts, and audit-ready logs" }
+    ]
+  },
+  "closing": {
+    "title": "Recommended next steps",
+    "points": [
+      "Confirm source system contracts for call audio and transcript metadata.",
+      "Run a pilot with representative calls to tune extraction and topic models.",
+      "Add private networking, managed identity, and production monitoring guardrails.",
+      "Validate responsible AI, retention, and audit requirements with stakeholders."
+    ],
+    "cta": {
+      "label": "Next workshop",
+      "detail": "Map the reference architecture to your tenant, data sources, and compliance boundaries."
+    }
+  }
+}

@@ -1,8 +1,26 @@
 // recipes/layouts/process-flow.js
-// content: { title?, steps: [ { label, body? } ] }
+// content: { title?, steps: [ { label, body?, icon? } ] }
 const S = require("../lib/style_apply");
+const { renderLucide, renderAzure } = require("../lib/icon_render");
+const { inferIcon, resolveIconSpec } = require("../lib/icon_keywords");
 
-module.exports = function processFlow(pres, theme, content = {}) {
+function cssColor(color) {
+  if (!color) return "#000000";
+  return color.startsWith("#") ? color : `#${color}`;
+}
+
+async function resolveIcon(spec, theme, sizePx = 96) {
+  if (spec === null) return null;
+  const r = resolveIconSpec(spec);
+  if (!r) return null;
+  if (r.src === "azure") return await renderAzure(r.name, { sizePx });
+  return await renderLucide(r.name, {
+    color: cssColor(r.color || theme.colors.accent),
+    sizePx,
+  });
+}
+
+module.exports = async function processFlow(pres, theme, content = {}) {
   const slide = S.newSlide(pres, theme);
   S.applyMotif(slide, pres, theme);
   if (content.title) {
@@ -20,19 +38,39 @@ module.exports = function processFlow(pres, theme, content = {}) {
   const y = content.title ? 2.6 : 2.0;
   const h = 2.0;
 
-  steps.forEach((s, i) => {
+  for (let i = 0; i < steps.length; i++) {
+    const s = steps[i] || {};
     const x = m + i * (stepW + arrowW + gap);
     S.applyCard(slide, pres, x, y, stepW, h, theme);
+
+    const iconSpec = s.icon === null ? null : (s.icon || inferIcon(s.label));
+    const iconUrl = await resolveIcon(iconSpec, theme, 96);
+    const iconSize = 0.5;
+    if (iconUrl) {
+      S.applyIcon(slide, iconUrl, x + 0.22, y + 0.22, iconSize);
+    }
+
+    const badgeSize = 0.36;
+    const badgeX = x + stepW - badgeSize - 0.18;
+    const badgeY = y + 0.18;
+    const badgeTextColor = theme.modes && theme.modes.dark ? theme.colors.foreground : theme.colors.background;
+    slide.addShape(pres.shapes.OVAL, {
+      x: badgeX, y: badgeY, w: badgeSize, h: badgeSize,
+      fill: { color: theme.colors.accent },
+      line: { color: theme.colors.accent, width: 0 },
+    });
     slide.addText(String(i + 1), {
-      x: x + 0.2, y: y + 0.15, w: 0.6, h: 0.5,
-      fontSize: theme.type_scale.section_pt,
+      x: badgeX, y: badgeY + 0.01, w: badgeSize, h: badgeSize,
+      fontSize: theme.type_scale.caption_pt + 1,
       bold: true,
       fontFace: theme.fonts.display || theme.fonts.heading,
-      color: theme.colors.accent,
-      align: "left", valign: "top", margin: 0,
+      color: badgeTextColor,
+      align: "center", valign: "middle", margin: 0,
     });
+
+    const labelY = iconUrl ? y + 0.82 : y + 0.55;
     slide.addText(s.label || "", {
-      x: x + 0.2, y: y + 0.7, w: stepW - 0.4, h: 0.6,
+      x: x + 0.2, y: labelY, w: stepW - 0.4, h: 0.48,
       fontSize: theme.type_scale.body_pt + 2,
       bold: true,
       fontFace: theme.fonts.heading,
@@ -40,8 +78,9 @@ module.exports = function processFlow(pres, theme, content = {}) {
       align: "left", valign: "top", margin: 0,
     });
     if (s.body) {
+      const bodyY = labelY + 0.52;
       slide.addText(s.body, {
-        x: x + 0.2, y: y + 1.3, w: stepW - 0.4, h: h - 1.35,
+        x: x + 0.2, y: bodyY, w: stepW - 0.4, h: Math.max(0.4, y + h - 0.2 - bodyY),
         fontSize: theme.type_scale.body_pt - 2,
         fontFace: theme.fonts.body,
         color: theme.colors.subtle_text || theme.colors.foreground,
@@ -58,7 +97,7 @@ module.exports = function processFlow(pres, theme, content = {}) {
         rotate: 90,
       });
     }
-  });
+  }
 
   return slide;
 };

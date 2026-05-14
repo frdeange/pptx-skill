@@ -31,23 +31,24 @@
     "value": "$412B",
     "label": "Total addressable market by 2029",
     "sublabel": "Enterprise inference spend, including the rapid migration from training-as-a-service to production inference.",
-    "source": "Gartner, Inference Spend Forecast 2025"
+    "source": "Gartner, Inference Spend Forecast 2025",
+    "icon": "dollar-sign"
   },
   "product": {
     "title": "Three pillars",
     "pillars": [
-      { "title": "Route", "body": "Live model selection on every request based on prompt and policy." },
-      { "title": "Score", "body": "Continuous evaluation pipelines that learn your taste, not a generic benchmark." },
-      { "title": "Govern", "body": "Audit trail, policy-as-code, regional routing, and budget guardrails." }
+      { "title": "Route", "body": "Live model selection on every request based on prompt and policy.", "icon": "git-branch" },
+      { "title": "Score", "body": "Continuous evaluation pipelines that learn your taste, not a generic benchmark.", "icon": "bar-chart-3" },
+      { "title": "Govern", "body": "Audit trail, policy-as-code, regional routing, and budget guardrails.", "icon": "shield" }
     ]
   },
   "traction": {
     "title": "Traction",
     "stats": [
-      { "value": "187", "label": "Paying customers", "sublabel": "↑ 4.2× YoY" },
-      { "value": "$8.6M", "label": "ARR",            "sublabel": "Up from $1.9M last year" },
-      { "value": "62%",   "label": "Avg cost cut",   "sublabel": "Across production workloads" },
-      { "value": "131%",  "label": "Net retention",  "sublabel": "Expansion-led" }
+      { "value": "187", "label": "Paying customers", "sublabel": "↑ 4.2× YoY", "icon": "users" },
+      { "value": "$8.6M", "label": "ARR",            "sublabel": "Up from $1.9M last year", "icon": "dollar-sign" },
+      { "value": "62%",   "label": "Avg cost cut",   "sublabel": "Across production workloads", "icon": "trending-down" },
+      { "value": "131%",  "label": "Net retention",  "sublabel": "Expansion-led", "icon": "repeat" }
     ]
   },
   "business": {
