@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Q4 Financial Review",
+    "author": "Finance",
+    "company": "Acme",
+    "eyebrow": "FY26 · Q4"
+  },
+  "cover": {
+    "title": "Q4 Financial Review",
+    "subtitle": "Headline results, revenue bridge, public comps, and sensitivity."
+  },
+  "headline": {
+    "title": "Headline numbers",
+    "stats": [
+      { "value": "$184M", "label": "Revenue", "sublabel": "+22% YoY" },
+      { "value": "78.4%", "label": "Gross margin", "sublabel": "+1.6pt YoY" },
+      { "value": "$31M",  "label": "Adj. EBITDA", "sublabel": "Best quarter ever" },
+      { "value": "131%",  "label": "Net retention", "sublabel": "Expansion-led" }
+    ]
+  },
+  "bridge": {
+    "title": "Revenue bridge — Q3 to Q4",
+    "items": [
+      { "label": "Q3 Revenue",      "value": 151, "kind": "start" },
+      { "label": "Expansion",       "value": 22,  "kind": "add" },
+      { "label": "New logos",       "value": 18,  "kind": "add" },
+      { "label": "Churn",           "value": -7,  "kind": "sub" },
+      { "label": "Q4 Revenue",      "value": 184, "kind": "end" }
+    ]
+  },
+  "trend": {
+    "title": "Revenue trend",
+    "takeaway": "Eight quarters of compounding growth above 20% YoY.",
+    "chart": {
+      "type": "line",
+      "data": [
+        {
+          "name": "Revenue ($M)",
+          "labels": ["Q1", "Q2", "Q3", "Q4", "Q1", "Q2", "Q3", "Q4"],
+          "values": [92, 101, 114, 122, 131, 142, 151, 184]
+        }
+      ]
+    }
+  },
+  "comps": {
+    "title": "Public comps",
+    "columns": ["Company", "Revenue", "Growth", "GM", "EV/Rev"],
+    "rows": [
+      ["Acme",         "$184M", "+22%", "78%", "11.4x"],
+      ["AlphaCorp",    "$420M", "+18%", "74%", "9.8x"],
+      ["BetaSystems",  "$310M", "+14%", "71%", "7.1x"],
+      ["GammaCloud",   "$96M",  "+34%", "79%", "13.2x"],
+      ["DeltaPlatform","$540M", "+11%", "69%", "6.4x"]
+    ]
+  },
+  "sensitivity": {
+    "title": "NPV sensitivity ($M)",
+    "grid": {
+      "rowAxis": { "label": "Discount rate", "values": ["8%", "10%", "12%", "14%"] },
+      "colAxis": { "label": "Terminal growth", "values": ["2%", "3%", "4%"] },
+      "cells": [
+        [ 612, 671, 742 ],
+        [ 528, 574, 627 ],
+        [ 458, 494, 535 ],
+        [ 401, 429, 461 ]
+      ]
+    }
+  },
+  "closing": {
+    "title": "Takeaways",
+    "points": [
+      "Growth is reaccelerating off a larger base, driven by expansion.",
+      "Gross margin discipline holding; mix is structurally favorable.",
+      "EBITDA inflection has now sustained for three quarters.",
+      "Sensitivity range remains attractive across reasonable assumptions.",
+      "FY27 guidance to be issued with full-year results in February."
+    ],
+    "cta": { "label": "Detailed model", "detail": "investor.example/q4" }
+  }
+}

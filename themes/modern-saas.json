@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "modern-saas",
+  "name": "Modern SaaS (Stripe-like)",
+  "source": "Generic modern-SaaS aesthetic — light, clean grid, vibrant single accent.",
+  "best_for": ["saas-pitch", "product-demo", "developer-tools", "startup"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "FFFFFF",
+    "foreground": "0A2540",
+    "primary": "635BFF",
+    "secondary": "0A2540",
+    "accent": "00D4FF",
+    "support": "00C58E",
+    "muted": "F6F9FC",
+    "subtle_text": "425466",
+    "scheme": {
+      "dk1": "0A2540", "lt1": "FFFFFF",
+      "dk2": "635BFF", "lt2": "F6F9FC",
+      "accent1": "635BFF", "accent2": "00D4FF",
+      "accent3": "00C58E", "accent4": "FFCB45",
+      "accent5": "FF5C5C", "accent6": "A78BFA"
+    }
+  },
+  "fonts": {
+    "heading": "Calibri",
+    "body": "Calibri Light",
+    "display": "Calibri",
+    "mono": "Cascadia Mono"
+  },
+  "type_scale": {
+    "display_pt": 64,
+    "title_pt": 40,
+    "section_pt": 24,
+    "body_pt": 16,
+    "caption_pt": 11,
+    "stat_pt": 88
+  },
+  "spacing": {
+    "margin_in": 0.55,
+    "gap_in": 0.35,
+    "card_radius_in": 0.1,
+    "block_y_in": 1.4
+  },
+  "motif": "soft-cards",
+  "motif_options": {
+    "card_fill": "FFFFFF",
+    "card_border": "E3E8EF",
+    "section_accent_line": "635BFF"
+  },
+  "modes": { "dark": false }
+}

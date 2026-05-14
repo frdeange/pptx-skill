@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Halo — Product Keynote",
+    "author": "Halo Team",
+    "company": "Halo",
+    "eyebrow": "Halo · 2026"
+  },
+  "cover": {
+    "title": "One ring. Everything connected.",
+    "subtitle": "The most personal product we have ever made."
+  },
+  "tease": {
+    "value": "Hello.",
+    "label": "Three years. One ambition. One product."
+  },
+  "reveal": {
+    "title": "Meet Halo.",
+    "body": "A wearable so light you forget it is there — and so capable you forget what came before.",
+    "stat": { "value": "9.4g", "label": "Total weight" }
+  },
+  "features": {
+    "title": "Three breakthroughs",
+    "cards": [
+      { "title": "All-day", "body": "72-hour battery on a single charge. Real-world conditions, not lab specs." },
+      { "title": "On-device", "body": "Voice, vitals, and intent — all processed locally. Privacy is not a setting." },
+      { "title": "Open", "body": "Works with every major phone OS. No lock-in. No tax." }
+    ]
+  },
+  "quote": {
+    "quote": "It's the first wearable that I genuinely forget I'm wearing — until it solves something I didn't realize was a problem.",
+    "attribution": "Jordan Park",
+    "role": "Early access reviewer · The Verge"
+  },
+  "bigNumber": {
+    "value": "$249",
+    "label": "Starts at",
+    "sublabel": "Ships globally in 31 days."
+  },
+  "closing": {
+    "title": "Why this. Why now.",
+    "points": [
+      "The smallest neural chip we've ever made.",
+      "A sensor stack with five firsts.",
+      "Battery chemistry that finally caught up with our ambitions.",
+      "A team obsessed with details you'll never notice — until you do."
+    ],
+    "cta": { "label": "Pre-order", "detail": "halo.example · ships in 31 days" }
+  }
+}

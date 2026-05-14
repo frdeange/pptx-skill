@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "profiles": {
+    "conservative": {
+      "max_repeat_layout": 3,
+      "pattern_weight": 0.75,
+      "preferred_motifs": ["clean-divider", "kpi-band", "side-label"],
+      "palette_pool": [
+        ["0B1F3A", "1E3A8A", "E5E7EB", "FFFFFF"],
+        ["1F2937", "334155", "CBD5E1", "F8FAFC"],
+        ["002776", "81BC00", "EEF2F7", "FFFFFF"]
+      ],
+      "font_pairs": [
+        ["Calibri", "Calibri"],
+        ["Segoe UI", "Calibri"],
+        ["Cambria", "Calibri"]
+      ],
+      "layout_pool": [
+        "title-message",
+        "agenda",
+        "two-column",
+        "kpi-row",
+        "comparison",
+        "chart-focus",
+        "summary"
+      ]
+    },
+    "balanced": {
+      "max_repeat_layout": 2,
+      "pattern_weight": 0.55,
+      "preferred_motifs": ["icon-circles", "soft-cards", "section-stripe"],
+      "palette_pool": [
+        ["051C2C", "2251FF", "E8EEF8", "FFFFFF"],
+        ["2F3C7E", "F96167", "F9E795", "FFFFFF"],
+        ["065A82", "1C7293", "D9F0FF", "F8FAFC"],
+        ["6D2E46", "A26769", "ECE2D0", "FFFFFF"]
+      ],
+      "font_pairs": [
+        ["Trebuchet MS", "Calibri"],
+        ["Calibri", "Calibri Light"],
+        ["Cambria", "Calibri"],
+        ["Georgia", "Calibri"]
+      ],
+      "layout_pool": [
+        "title-message",
+        "agenda",
+        "two-column",
+        "three-cards",
+        "kpi-row",
+        "timeline",
+        "comparison",
+        "image-quote",
+        "chart-focus",
+        "process-flow",
+        "summary"
+      ]
+    },
+    "creative": {
+      "max_repeat_layout": 1,
+      "pattern_weight": 0.3,
+      "preferred_motifs": ["gradient-orb", "cutout-photo", "bold-callout"],
+      "palette_pool": [
+        ["0F172A", "22D3EE", "A78BFA", "F8FAFC"],
+        ["990011", "2F3C7E", "FCF6F5", "FFFFFF"],
+        ["B85042", "A7BEAE", "E7E8D1", "FFFFFF"],
+        ["028090", "02C39A", "00A896", "F8FFFE"]
+      ],
+      "font_pairs": [
+        ["Impact", "Arial"],
+        ["Arial Black", "Arial"],
+        ["Palatino", "Garamond"],
+        ["Trebuchet MS", "Calibri"]
+      ],
+      "layout_pool": [
+        "title-message",
+        "split-hero",
+        "image-quote",
+        "three-cards",
+        "kpi-row",
+        "timeline",
+        "process-flow",
+        "comparison",
+        "chart-focus",
+        "stat-callout",
+        "summary"
+      ]
+    }
+  }
+}
+

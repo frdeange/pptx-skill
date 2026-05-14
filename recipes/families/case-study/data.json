@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Atlas Foods — Operations Transformation",
+    "author": "Field Engagement Team",
+    "company": "Confidential",
+    "eyebrow": "Case study · 2025"
+  },
+  "cover": {
+    "title": "How Atlas Foods cut waste 41% without slowing the line.",
+    "subtitle": "A six-month operations transformation across 18 plants."
+  },
+  "problem": {
+    "title": "Production waste was masking margin",
+    "body": "Atlas was hitting throughput targets but losing 9.2% of finished goods to silent waste — scrap, overfills, and unplanned changeovers — invisible in monthly reports.",
+    "stat": { "value": "$47M", "label": "Annual silent loss" }
+  },
+  "context": {
+    "title": "Where Atlas started",
+    "before": [
+      "18 plants, four ERPs, no shared waste taxonomy.",
+      "Monthly variance reports landed 22 days late.",
+      "Line-level supervisors had no live KPI surfaced."
+    ],
+    "stakes": [
+      "Margin compression from rising input costs.",
+      "Customer SLAs threatened by changeover variability.",
+      "Audit risk from inconsistent batch records."
+    ]
+  },
+  "approach": {
+    "title": "Six-month rollout",
+    "steps": [
+      { "label": "Diagnose",  "body": "Two-week deep-dive at three pilot plants." },
+      { "label": "Standardize", "body": "Single waste taxonomy across all lines." },
+      { "label": "Instrument", "body": "Live KPI dashboards at the line and plant level." },
+      { "label": "Operate",    "body": "Daily 10-minute huddles + monthly variance walks." }
+    ]
+  },
+  "results": {
+    "title": "Six-month outcomes",
+    "stats": [
+      { "value": "-41%", "label": "Waste",           "sublabel": "vs. baseline" },
+      { "value": "+3.2pt", "label": "Gross margin",    "sublabel": "Year over year" },
+      { "value": "18→18", "label": "Plants live",     "sublabel": "Full rollout in 6 months" },
+      { "value": "$19M",  "label": "Annualized savings", "sublabel": "Year 1 run-rate" }
+    ]
+  },
+  "quote": {
+    "quote": "We thought we had a measurement problem. We actually had a habits problem. The dashboards made the habits unavoidable.",
+    "attribution": "Lena Ortiz",
+    "role": "COO, Atlas Foods"
+  },
+  "closing": {
+    "title": "What unlocked the win",
+    "points": [
+      "A shared waste taxonomy that survived four ERPs.",
+      "Real-time visibility surfaced to the people who could act.",
+      "Daily cadence small enough to stick, monthly cadence big enough to matter.",
+      "A pilot-to-rollout playbook that didn't slow as it scaled.",
+      "An executive sponsor who walked the line every Friday."
+    ],
+    "cta": { "label": "Replicate the playbook", "detail": "ops@example.com · 90-day diagnostic" }
+  }
+}

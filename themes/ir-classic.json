@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "ir-classic",
+  "name": "Investor Report Cream",
+  "source": "Premium investor relations / annual report aesthetic — cream, navy, gold.",
+  "best_for": ["investor-relations", "annual-report", "premium-corporate"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "F8F9F5",
+    "foreground": "0A2240",
+    "primary": "0A2240",
+    "secondary": "B08D57",
+    "accent": "B08D57",
+    "support": "8D5B2C",
+    "muted": "EFE9DD",
+    "subtle_text": "5B6770",
+    "scheme": {
+      "dk1": "0A2240", "lt1": "F8F9F5",
+      "dk2": "B08D57", "lt2": "EFE9DD",
+      "accent1": "B08D57", "accent2": "0A2240",
+      "accent3": "8D5B2C", "accent4": "5B6770",
+      "accent5": "9F1F2C", "accent6": "3C6E47"
+    }
+  },
+  "fonts": {
+    "heading": "Palatino",
+    "body": "Garamond",
+    "display": "Palatino",
+    "mono": "Consolas"
+  },
+  "type_scale": {
+    "display_pt": 58,
+    "title_pt": 36,
+    "section_pt": 22,
+    "body_pt": 14,
+    "caption_pt": 10,
+    "stat_pt": 76
+  },
+  "spacing": {
+    "margin_in": 0.7,
+    "gap_in": 0.4,
+    "card_radius_in": 0,
+    "block_y_in": 1.5
+  },
+  "motif": "clean-divider",
+  "motif_options": {
+    "divider_color": "B08D57",
+    "divider_height_in": 0.04
+  },
+  "modes": { "dark": false }
+}

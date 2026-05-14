@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "microsoft-collaboration",
+  "name": "Microsoft Collaboration (Copilot/AI)",
+  "source": "Inspired by the public Microsoft 'Collaboration [Light]' template (Agent Framework deck) — design tokens only.",
+  "best_for": ["copilot-pitches", "ai-keynotes", "internal-innovation", "modern-saas"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "FFFFFF",
+    "foreground": "281933",
+    "primary": "C495E6",
+    "secondary": "24ADF2",
+    "accent": "FE7731",
+    "support": "78D84A",
+    "muted": "F8F6FA",
+    "subtle_text": "5A4861",
+    "scheme": {
+      "dk1": "281933", "lt1": "FFFFFF",
+      "dk2": "301E3C", "lt2": "F8F6FA",
+      "accent1": "C495E6", "accent2": "24ADF2",
+      "accent3": "79D4F2", "accent4": "78D84A",
+      "accent5": "FFDE3F", "accent6": "FE7731"
+    }
+  },
+  "fonts": {
+    "heading": "Segoe UI Semibold",
+    "body": "Segoe UI",
+    "display": "Segoe UI Light",
+    "mono": "Cascadia Mono"
+  },
+  "type_scale": {
+    "display_pt": 68,
+    "title_pt": 42,
+    "section_pt": 24,
+    "body_pt": 16,
+    "caption_pt": 11,
+    "stat_pt": 88
+  },
+  "spacing": {
+    "margin_in": 0.55,
+    "gap_in": 0.35,
+    "card_radius_in": 0.08,
+    "block_y_in": 1.45
+  },
+  "motif": "gradient-orb",
+  "motif_options": {
+    "orb_color": "C495E6",
+    "orb_secondary": "24ADF2",
+    "orb_opacity": 0.18
+  },
+  "modes": { "dark": false }
+}

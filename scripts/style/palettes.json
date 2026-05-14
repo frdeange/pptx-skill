@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "palettes": [
+    {
+      "name": "Midnight Executive",
+      "tags": ["corporate", "board", "finance", "navy"],
+      "colors": { "primary": "1E2761", "secondary": "CADCFC", "accent": "FFFFFF", "neutral": "0B1220" }
+    },
+    {
+      "name": "Forest & Moss",
+      "tags": ["sustainability", "agri", "outdoors", "green"],
+      "colors": { "primary": "2C5F2D", "secondary": "97BC62", "accent": "F5F5F5", "neutral": "FFFFFF" }
+    },
+    {
+      "name": "Coral Energy",
+      "tags": ["retail", "lifestyle", "consumer", "vibrant"],
+      "colors": { "primary": "F96167", "secondary": "F9E795", "accent": "2F3C7E", "neutral": "FFFFFF" }
+    },
+    {
+      "name": "Warm Terracotta",
+      "tags": ["hospitality", "design", "warm", "earthy"],
+      "colors": { "primary": "B85042", "secondary": "E7E8D1", "accent": "A7BEAE", "neutral": "FFFFFF" }
+    },
+    {
+      "name": "Ocean Gradient",
+      "tags": ["tech", "ops", "calm", "blue"],
+      "colors": { "primary": "065A82", "secondary": "1C7293", "accent": "21295C", "neutral": "F8FAFC" }
+    },
+    {
+      "name": "Charcoal Minimal",
+      "tags": ["editorial", "premium", "minimal", "neutral"],
+      "colors": { "primary": "36454F", "secondary": "F2F2F2", "accent": "212121", "neutral": "FFFFFF" }
+    },
+    {
+      "name": "Teal Trust",
+      "tags": ["health", "saas", "trust", "teal"],
+      "colors": { "primary": "028090", "secondary": "00A896", "accent": "02C39A", "neutral": "F8FFFE" }
+    },
+    {
+      "name": "Berry & Cream",
+      "tags": ["lifestyle", "services", "warm", "berry"],
+      "colors": { "primary": "6D2E46", "secondary": "A26769", "accent": "ECE2D0", "neutral": "FFFFFF" }
+    },
+    {
+      "name": "Sage Calm",
+      "tags": ["wellness", "education", "soft", "sage"],
+      "colors": { "primary": "84B59F", "secondary": "69A297", "accent": "50808E", "neutral": "F4F7F5" }
+    },
+    {
+      "name": "Cherry Bold",
+      "tags": ["launch", "brand", "bold", "red"],
+      "colors": { "primary": "990011", "secondary": "FCF6F5", "accent": "2F3C7E", "neutral": "FFFFFF" }
+    },
+    {
+      "name": "Neon Night",
+      "tags": ["tech", "keynote", "dark", "neon"],
+      "colors": { "primary": "0F172A", "secondary": "22D3EE", "accent": "A78BFA", "neutral": "F8FAFC" }
+    },
+    {
+      "name": "IR Cream",
+      "tags": ["investor", "annual-report", "premium", "cream"],
+      "colors": { "primary": "F8F9F5", "secondary": "0A2240", "accent": "B08D57", "neutral": "FFFFFF" }
+    },
+    {
+      "name": "Desert Sun",
+      "tags": ["travel", "warm", "desert", "orange"],
+      "colors": { "primary": "C24914", "secondary": "F4B860", "accent": "264653", "neutral": "F8F3EC" }
+    },
+    {
+      "name": "Indigo Lab",
+      "tags": ["research", "data", "engineering", "indigo"],
+      "colors": { "primary": "1E1B4B", "secondary": "6366F1", "accent": "F472B6", "neutral": "F8FAFC" }
+    }
+  ]
+}

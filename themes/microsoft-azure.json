@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "microsoft-azure",
+  "name": "Microsoft Azure 2023",
+  "source": "Inspired by the public Microsoft Foundry / Azure 2023 pitch template (design tokens only).",
+  "best_for": ["azure-pitches", "customer-briefings", "technical-sales", "internal-business"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "FFFFFF",
+    "foreground": "000000",
+    "primary": "0078D4",
+    "secondary": "2A446F",
+    "accent": "F4364F",
+    "support": "49C5B1",
+    "muted": "E8E6DF",
+    "subtle_text": "5C5C5C",
+    "scheme": {
+      "dk1": "000000", "lt1": "FFFFFF",
+      "dk2": "0078D4", "lt2": "E8E6DF",
+      "accent1": "0078D4", "accent2": "2A446F",
+      "accent3": "49C5B1", "accent4": "8DE971",
+      "accent5": "F4364F", "accent6": "C03BC4"
+    }
+  },
+  "fonts": {
+    "heading": "Segoe UI Semibold",
+    "body": "Segoe UI",
+    "display": "Segoe UI",
+    "mono": "Cascadia Mono"
+  },
+  "type_scale": {
+    "display_pt": 64,
+    "title_pt": 40,
+    "section_pt": 24,
+    "body_pt": 16,
+    "caption_pt": 11,
+    "stat_pt": 84
+  },
+  "spacing": {
+    "margin_in": 0.5,
+    "gap_in": 0.35,
+    "card_radius_in": 0.06,
+    "block_y_in": 1.4
+  },
+  "motif": "fluent-cards",
+  "motif_options": {
+    "card_fill": "FFFFFF",
+    "card_border": "E5E5E5",
+    "card_shadow_opacity": 0.08,
+    "section_accent_line": "0078D4"
+  },
+  "modes": { "dark": false }
+}

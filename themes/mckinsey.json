@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "mckinsey",
+  "name": "Consulting Navy (McKinsey-style)",
+  "source": "Generic consulting visual language — navy/light grid, chart-forward, restrained.",
+  "best_for": ["strategy", "board-decks", "consulting", "advisory"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "FFFFFF",
+    "foreground": "051C2C",
+    "primary": "051C2C",
+    "secondary": "2251FF",
+    "accent": "2251FF",
+    "support": "B8C4D1",
+    "muted": "F3F5F7",
+    "subtle_text": "5B6770",
+    "scheme": {
+      "dk1": "051C2C", "lt1": "FFFFFF",
+      "dk2": "2251FF", "lt2": "F3F5F7",
+      "accent1": "2251FF", "accent2": "051C2C",
+      "accent3": "B8C4D1", "accent4": "7B8794",
+      "accent5": "F0B429", "accent6": "DA1F38"
+    }
+  },
+  "fonts": {
+    "heading": "Georgia",
+    "body": "Calibri",
+    "display": "Georgia",
+    "mono": "Consolas"
+  },
+  "type_scale": {
+    "display_pt": 56,
+    "title_pt": 36,
+    "section_pt": 22,
+    "body_pt": 14,
+    "caption_pt": 10,
+    "stat_pt": 72
+  },
+  "spacing": {
+    "margin_in": 0.6,
+    "gap_in": 0.35,
+    "card_radius_in": 0,
+    "block_y_in": 1.3
+  },
+  "motif": "kpi-band",
+  "motif_options": {
+    "band_color": "051C2C",
+    "section_accent_line": "2251FF"
+  },
+  "modes": { "dark": false }
+}

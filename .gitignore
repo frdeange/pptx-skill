@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Generated deck outputs
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+qa-out/
+style-plan.json
+*-report.json
+*.layout-report.json
+
+# Source decks (NOT redistributed — copyright + large files)
+# Drop your own .pptx files into references/ to derive themes; they stay local.
+references/*
+!references/README.md
+
+# Python environments
+.venv/
+venv/
+env/
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "All-hands · December",
+    "author": "Leadership",
+    "company": "Acme",
+    "eyebrow": "All-hands · December"
+  },
+  "cover": {
+    "title": "Hello, December.",
+    "subtitle": "A quick look at what shipped, what's next, and a few people to celebrate."
+  },
+  "agenda": [
+    { "label": "The numbers",   "time": "5 min" },
+    { "label": "Shout-outs",    "time": "10 min" },
+    { "label": "What shipped",  "time": "10 min" },
+    { "label": "What's next",   "time": "10 min" },
+    { "label": "Q&A",           "time": "15 min" }
+  ],
+  "kpis": {
+    "title": "By the numbers",
+    "stats": [
+      { "value": "+12%",  "label": "Net new ARR",     "sublabel": "vs. last month" },
+      { "value": "97.3%", "label": "Uptime",          "sublabel": "Trailing 30 days" },
+      { "value": "8",     "label": "New teammates",   "sublabel": "Welcome on board" },
+      { "value": "131",   "label": "PRs merged",      "sublabel": "Across the org" }
+    ]
+  },
+  "shoutouts": {
+    "title": "Shout-outs",
+    "cards": [
+      { "title": "Maya · Eng", "body": "Quietly carried the incident response upgrade across the line." },
+      { "title": "Diego · CX", "body": "Turned a churn risk into a $480K expansion in two weeks." },
+      { "title": "Priya · Ops", "body": "Saved the team ~6 hours/week with the new onboarding script." }
+    ]
+  },
+  "milestones": {
+    "title": "What shipped",
+    "phases": [
+      { "when": "Week 1", "label": "v3.2 GA",        "body": "Public release." },
+      { "when": "Week 2", "label": "EU region",      "body": "Sovereign data path live." },
+      { "when": "Week 3", "label": "Audit log API",  "body": "Top customer ask shipped." },
+      { "when": "Week 4", "label": "Pricing v2",     "body": "Usage-based plans active." }
+    ]
+  },
+  "next": {
+    "title": "What's next: launch readiness for January.",
+    "body": "Three workstreams need eyes from across the org. Sign up at go/launch-readiness.",
+    "stat": { "value": "31 days", "label": "Until launch" }
+  },
+  "closing": {
+    "title": "Asks of you this month",
+    "points": [
+      "Pair with the launch readiness team — even one hour helps.",
+      "Schedule your Q1 1:1 cadence before the holiday break.",
+      "Submit your dependency map to the platform team this week.",
+      "Take your time off — seriously."
+    ],
+    "cta": { "label": "Questions?", "detail": "#ask-leadership" }
+  }
+}

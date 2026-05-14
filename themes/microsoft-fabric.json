@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "microsoft-fabric",
+  "name": "Microsoft Fabric (FabCon)",
+  "source": "Inspired by the public Microsoft Fabric / FabCon Atlanta 2026 template (design tokens only).",
+  "best_for": ["data-platform", "fabric-pitches", "conference-talks", "editorial"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "FFFFFF",
+    "foreground": "00304B",
+    "primary": "00304B",
+    "secondary": "007963",
+    "accent": "BCA045",
+    "support": "8DC8E8",
+    "muted": "F5F2EA",
+    "subtle_text": "4A5862",
+    "scheme": {
+      "dk1": "00304B", "lt1": "FFFFFF",
+      "dk2": "007963", "lt2": "FFFFFF",
+      "accent1": "BCA045", "accent2": "8DC8E8",
+      "accent3": "C4B3E2", "accent4": "D49DD6",
+      "accent5": "FFB900", "accent6": "FFA38A"
+    }
+  },
+  "fonts": {
+    "heading": "Segoe UI Semibold",
+    "body": "Segoe UI",
+    "display": "Segoe UI Light",
+    "mono": "Cascadia Mono"
+  },
+  "type_scale": {
+    "display_pt": 72,
+    "title_pt": 44,
+    "section_pt": 26,
+    "body_pt": 16,
+    "caption_pt": 11,
+    "stat_pt": 92
+  },
+  "spacing": {
+    "margin_in": 0.6,
+    "gap_in": 0.4,
+    "card_radius_in": 0.04,
+    "block_y_in": 1.5
+  },
+  "motif": "side-label",
+  "motif_options": {
+    "side_label_color": "BCA045",
+    "section_accent_line": "BCA045"
+  },
+  "modes": { "dark": false }
+}

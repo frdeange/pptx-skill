@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "motifs": [
+    {
+      "id": "clean-divider",
+      "profile_fit": ["conservative"],
+      "description": "Subtle full-width band as section separator. Low visual volume.",
+      "do": ["Use 0.05-0.1 in tall band", "Same color across all sections"],
+      "dont": ["Add gradient", "Stack multiple bands"]
+    },
+    {
+      "id": "kpi-band",
+      "profile_fit": ["conservative"],
+      "description": "Thin top band with KPI markers (small dots, lines).",
+      "do": ["Keep band height under 0.4 in", "Right-align KPIs"],
+      "dont": ["Make it visually heavier than the title"]
+    },
+    {
+      "id": "side-label",
+      "profile_fit": ["conservative", "balanced"],
+      "description": "Vertical label on left edge ('01 / Strategy').",
+      "do": ["Rotate text 90 degrees", "Use neutral color"],
+      "dont": ["Use larger than 12pt"]
+    },
+    {
+      "id": "icon-circles",
+      "profile_fit": ["balanced"],
+      "description": "Icons inside small colored circles next to section headers or list items.",
+      "do": ["Same circle size across deck", "One color family per deck"],
+      "dont": ["Use a different icon style per slide"]
+    },
+    {
+      "id": "soft-cards",
+      "profile_fit": ["balanced"],
+      "description": "Light cards with 1pt border + soft shadow (opacity 0.10-0.15).",
+      "do": ["Same corner radius across the deck", "Consistent padding"],
+      "dont": ["Mix sharp and rounded corners in one deck"]
+    },
+    {
+      "id": "section-stripe",
+      "profile_fit": ["balanced"],
+      "description": "Full-bleed colored stripe for section dividers.",
+      "do": ["Reverse color for next content slide for contrast"],
+      "dont": ["Use on every body slide"]
+    },
+    {
+      "id": "gradient-orb",
+      "profile_fit": ["creative"],
+      "description": "Soft gradient blob behind content. Adds depth.",
+      "do": ["Place behind text with strong contrast", "Stay below 25% slide area"],
+      "dont": ["Use on slides with dense charts"]
+    },
+    {
+      "id": "cutout-photo",
+      "profile_fit": ["creative"],
+      "description": "Photo with subject cut out, placed over text.",
+      "do": ["Crop to person/object", "Use on title and section openers"],
+      "dont": ["Use cheap stock photos"]
+    },
+    {
+      "id": "bold-callout",
+      "profile_fit": ["creative"],
+      "description": "Oversized quote or number on a contrasting half of the slide.",
+      "do": ["Pair with one short caption", "Use 60-220pt size"],
+      "dont": ["Add bullet points to the same slide"]
+    }
+  ]
+}

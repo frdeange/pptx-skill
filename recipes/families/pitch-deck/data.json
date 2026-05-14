@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "Lattice — Series A",
+    "author": "Lattice Founding Team",
+    "company": "Lattice Inc.",
+    "eyebrow": "Series A · 2026"
+  },
+  "cover": {
+    "title": "Inference, without the bill shock.",
+    "subtitle": "Lattice routes every LLM call to the cheapest model that still meets your quality bar."
+  },
+  "problem": {
+    "title": "Teams pay 10× for AI that is 'good enough'",
+    "body": "Most production traffic gets routed to a single flagship model, even when a smaller model would meet the quality threshold. The result: budgets explode while quality plateaus.",
+    "stat": { "value": "$94B", "label": "Wasted on overkill inference in 2025" }
+  },
+  "solution": {
+    "title": "What Lattice does",
+    "what": [
+      "Drop-in proxy for OpenAI, Anthropic, Azure, Bedrock.",
+      "Per-request quality scoring, sub-200ms.",
+      "Automatic fallback policies you control."
+    ],
+    "why": [
+      "Quality stays at or above your baseline.",
+      "Average spend drops 38–62% in pilots.",
+      "Zero code changes — just swap the endpoint."
+    ]
+  },
+  "market": {
+    "value": "$412B",
+    "label": "Total addressable market by 2029",
+    "sublabel": "Enterprise inference spend, including the rapid migration from training-as-a-service to production inference.",
+    "source": "Gartner, Inference Spend Forecast 2025"
+  },
+  "product": {
+    "title": "Three pillars",
+    "pillars": [
+      { "title": "Route", "body": "Live model selection on every request based on prompt and policy." },
+      { "title": "Score", "body": "Continuous evaluation pipelines that learn your taste, not a generic benchmark." },
+      { "title": "Govern", "body": "Audit trail, policy-as-code, regional routing, and budget guardrails." }
+    ]
+  },
+  "traction": {
+    "title": "Traction",
+    "stats": [
+      { "value": "187", "label": "Paying customers", "sublabel": "↑ 4.2× YoY" },
+      { "value": "$8.6M", "label": "ARR",            "sublabel": "Up from $1.9M last year" },
+      { "value": "62%",   "label": "Avg cost cut",   "sublabel": "Across production workloads" },
+      { "value": "131%",  "label": "Net retention",  "sublabel": "Expansion-led" }
+    ]
+  },
+  "business": {
+    "title": "Business model",
+    "earn": [
+      "Per-token routing fee, billed monthly.",
+      "Enterprise tier with private deployments.",
+      "Marketplace take-rate on partner models."
+    ],
+    "economics": [
+      "78% gross margin at scale.",
+      "Payback in 4.1 months.",
+      "ACV growing from $46K to $122K in 18 months."
+    ]
+  },
+  "roadmap": {
+    "title": "12-month roadmap",
+    "phases": [
+      { "when": "Q1", "label": "GA EU + UK",        "body": "Region-pinned routing." },
+      { "when": "Q2", "label": "Fine-tune router",  "body": "Customer-specific evaluators." },
+      { "when": "Q3", "label": "Agent traffic",     "body": "Multi-step orchestration." },
+      { "when": "Q4", "label": "On-prem",           "body": "Air-gapped deployment." }
+    ]
+  },
+  "ask": {
+    "title": "Raising $24M Series A",
+    "body": "To scale go-to-market in the US and EU, build the eval-as-a-service team, and ship private/on-prem in Q4.",
+    "stat": { "value": "$24M", "label": "Series A — led + reserved" }
+  },
+  "closing": {
+    "title": "Why now",
+    "points": [
+      "Inference is now the dominant cost line for AI products.",
+      "Multi-model is mainstream — every CTO is integrating 4+ providers.",
+      "Quality measurement is finally cheap enough to do per-request.",
+      "Customers will pay to stop choosing between cost and quality.",
+      "The team has shipped at OpenAI, Stripe, Datadog, and Snowflake."
+    ],
+    "cta": { "label": "Let's talk", "detail": "team@lattice.example · lattice.example/series-a" }
+  }
+}

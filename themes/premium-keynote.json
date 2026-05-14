@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "premium-keynote",
+  "name": "Premium Keynote (dark, oversized)",
+  "source": "Generic 'Apple-keynote' aesthetic — dark dominant, oversized type, minimal per slide.",
+  "best_for": ["product-launch", "keynote", "brand-reveal", "marketing-flagship"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "0F0F11",
+    "foreground": "F8FAFC",
+    "primary": "F8FAFC",
+    "secondary": "9CA3AF",
+    "accent": "FF3B30",
+    "support": "22D3EE",
+    "muted": "1F1F23",
+    "subtle_text": "9CA3AF",
+    "scheme": {
+      "dk1": "0F0F11", "lt1": "F8FAFC",
+      "dk2": "1F1F23", "lt2": "9CA3AF",
+      "accent1": "F8FAFC", "accent2": "FF3B30",
+      "accent3": "22D3EE", "accent4": "FBBF24",
+      "accent5": "34D399", "accent6": "A78BFA"
+    }
+  },
+  "fonts": {
+    "heading": "Arial Black",
+    "body": "Arial",
+    "display": "Impact",
+    "mono": "Consolas"
+  },
+  "type_scale": {
+    "display_pt": 120,
+    "title_pt": 64,
+    "section_pt": 32,
+    "body_pt": 18,
+    "caption_pt": 12,
+    "stat_pt": 220
+  },
+  "spacing": {
+    "margin_in": 0.6,
+    "gap_in": 0.4,
+    "card_radius_in": 0.1,
+    "block_y_in": 1.6
+  },
+  "motif": "bold-callout",
+  "motif_options": {
+    "callout_color": "FF3B30"
+  },
+  "modes": { "dark": true }
+}

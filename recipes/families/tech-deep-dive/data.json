@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "title": "Inference Router — deep dive",
+    "author": "Platform Engineering",
+    "company": "Acme",
+    "eyebrow": "Engineering deep dive"
+  },
+  "cover": {
+    "title": "Inference Router: an architecture deep dive",
+    "subtitle": "How we cut p50 latency by 43% while routing across five model providers."
+  },
+  "context": {
+    "title": "Context",
+    "what": [
+      "A request-level router across OpenAI, Anthropic, Azure, Bedrock, and an internal model.",
+      "Sub-200ms decision time on the hot path.",
+      "Policy + quality scoring, both extensible per tenant."
+    ],
+    "why": [
+      "Single-model routing was leaving 38–62% cost on the table.",
+      "Per-request quality is finally fast enough to be production.",
+      "Multi-provider is the new default — locking in is the new technical debt."
+    ]
+  },
+  "architecture": {
+    "title": "Architecture",
+    "steps": [
+      { "label": "Ingress",   "body": "OpenAI-compatible API surface." },
+      { "label": "Scorer",    "body": "Lightweight quality predictor, 8ms p99." },
+      { "label": "Policy",    "body": "Tenant-scoped routing rules and budgets." },
+      { "label": "Dispatch",  "body": "Provider clients with circuit breakers." },
+      { "label": "Telemetry", "body": "Per-request quality, cost, latency log." }
+    ]
+  },
+  "perf": {
+    "title": "Performance",
+    "takeaway": "We are bottlenecked by provider, not by us. P50 added latency is below 30ms.",
+    "chart": {
+      "type": "bar",
+      "data": [
+        {
+          "name": "p50 latency (ms)",
+          "labels": ["Direct", "Naïve proxy", "Lattice (this work)"],
+          "values": [820, 1140, 470]
+        }
+      ]
+    }
+  },
+  "numbers": {
+    "title": "By the numbers",
+    "stats": [
+      { "value": "-43%", "label": "p50 latency",   "sublabel": "vs. naïve proxy" },
+      { "value": "8ms",  "label": "Scorer p99",     "sublabel": "Hot path overhead" },
+      { "value": "5",    "label": "Providers live", "sublabel": "Hot-swappable" },
+      { "value": "62%",  "label": "Cost reduction", "sublabel": "Per workload median" }
+    ]
+  },
+  "tradeoffs": {
+    "title": "Trade-offs",
+    "gained": [
+      "Per-request quality routing.",
+      "Provider portability.",
+      "Tenant-scoped policy and budgets."
+    ],
+    "accepted": [
+      "More moving parts on the critical path.",
+      "Need for fast, stable provider clients.",
+      "Operational complexity in failure modes."
+    ]
+  },
+  "closing": {
+    "title": "What's next",
+    "points": [
+      "Multi-region active-active in Q2.",
+      "Per-tenant fine-tuned scorers.",
+      "Public OpenAPI spec + SDK in Q3.",
+      "On-prem / air-gapped variant by Q4."
+    ],
+    "cta": { "label": "Read the design doc", "detail": "go/lattice-design" }
+  }
+}

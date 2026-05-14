@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "deloitte",
+  "name": "Advisory Green (Deloitte-style)",
+  "source": "Generic advisory/transformation language — navy + green, structured layouts.",
+  "best_for": ["transformation", "advisory", "audit", "operations"],
+  "layout": "LAYOUT_WIDE",
+  "slide_size": { "w": 13.333, "h": 7.5 },
+  "colors": {
+    "background": "FFFFFF",
+    "foreground": "002776",
+    "primary": "002776",
+    "secondary": "81BC00",
+    "accent": "81BC00",
+    "support": "26890D",
+    "muted": "F2F4F7",
+    "subtle_text": "475467",
+    "scheme": {
+      "dk1": "002776", "lt1": "FFFFFF",
+      "dk2": "81BC00", "lt2": "F2F4F7",
+      "accent1": "81BC00", "accent2": "002776",
+      "accent3": "26890D", "accent4": "6CCAB8",
+      "accent5": "FFC72C", "accent6": "DA291C"
+    }
+  },
+  "fonts": {
+    "heading": "Calibri",
+    "body": "Calibri",
+    "display": "Cambria",
+    "mono": "Consolas"
+  },
+  "type_scale": {
+    "display_pt": 54,
+    "title_pt": 36,
+    "section_pt": 22,
+    "body_pt": 14,
+    "caption_pt": 10,
+    "stat_pt": 72
+  },
+  "spacing": {
+    "margin_in": 0.55,
+    "gap_in": 0.3,
+    "card_radius_in": 0,
+    "block_y_in": 1.3
+  },
+  "motif": "soft-cards",
+  "motif_options": {
+    "card_fill": "FFFFFF",
+    "card_border": "D0D5DD",
+    "section_accent_line": "81BC00"
+  },
+  "modes": { "dark": false }
+}

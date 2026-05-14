@@ -1,0 +1,29 @@
+{
+  "name": "pptx-skill",
+  "version": "1.0.0",
+  "description": "GitHub Copilot CLI skill for building professional PowerPoint decks with controlled variation. Uses Microsoft PowerPoint COM (Windows) for rendering and QA — no LibreOffice required.",
+  "license": "MIT",
+  "author": "frdeange",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frdeange/pptx-skill.git"
+  },
+  "homepage": "https://github.com/frdeange/pptx-skill#readme",
+  "bugs": {
+    "url": "https://github.com/frdeange/pptx-skill/issues"
+  },
+  "keywords": [
+    "copilot",
+    "copilot-cli",
+    "skill",
+    "pptx",
+    "powerpoint",
+    "presentation",
+    "deck",
+    "pptxgenjs"
+  ],
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

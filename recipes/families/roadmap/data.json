@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "Platform Roadmap FY26",
+    "author": "Platform Engineering",
+    "company": "Acme",
+    "eyebrow": "FY26 · Internal"
+  },
+  "cover": {
+    "title": "FY26 Platform Roadmap",
+    "subtitle": "The four quarterly themes that will compound into platform leverage by year-end."
+  },
+  "overview": {
+    "title": "Year at a glance",
+    "phases": [
+      { "when": "Q1", "label": "Foundation",  "body": "Identity, billing, telemetry unified." },
+      { "when": "Q2", "label": "Self-serve",  "body": "Internal teams onboard without us." },
+      { "when": "Q3", "label": "Scale",       "body": "Multi-region, multi-tenant maturity." },
+      { "when": "Q4", "label": "Open up",     "body": "Public APIs and partner program." }
+    ]
+  },
+  "quarters": [
+    {
+      "title": "Q1 — Foundation",
+      "themes": [
+        { "title": "Identity",   "body": "Single SSO surface across all internal tools." },
+        { "title": "Billing",    "body": "Usage-based metering reaches GA." },
+        { "title": "Telemetry",  "body": "OpenTelemetry baseline on all critical paths." }
+      ]
+    },
+    {
+      "title": "Q2 — Self-serve",
+      "themes": [
+        { "title": "Onboarding",  "body": "From request to first call: under 10 minutes." },
+        { "title": "Docs",        "body": "Versioned, searchable, ships with each release." },
+        { "title": "Sandbox",     "body": "One-click ephemeral environments per PR." }
+      ]
+    },
+    {
+      "title": "Q3 — Scale",
+      "themes": [
+        { "title": "Multi-region", "body": "EU + APAC active-active." },
+        { "title": "Tenancy",       "body": "Hard tenant isolation with shared control plane." },
+        { "title": "Cost",          "body": "Spot + reserved capacity strategy automated." }
+      ]
+    },
+    {
+      "title": "Q4 — Open up",
+      "themes": [
+        { "title": "Public APIs",  "body": "Stable v1 with SLAs and changelog." },
+        { "title": "Partner",      "body": "Two flagship partners live with us." },
+        { "title": "Marketplace",  "body": "Listing and revenue-share plumbing in place." }
+      ]
+    }
+  ],
+  "risks": {
+    "title": "Dependencies and risks",
+    "dependencies": [
+      "Identity work blocks self-serve onboarding.",
+      "Billing GA blocks public API monetization.",
+      "Multi-region requires the data team's CDC pipeline."
+    ],
+    "risks": [
+      "Hiring lag for SRE could push Q3 by one quarter.",
+      "Partner program success is dependent on legal review timeline.",
+      "OpenTelemetry rollout may surface cost shocks we can't yet size."
+    ]
+  },
+  "closing": {
+    "title": "Our commitments",
+    "points": [
+      "Quarterly readouts with shipped vs. planned, no hand-waving.",
+      "Every milestone has a named owner and a paired backup.",
+      "No mid-quarter scope changes without explicit trade-off.",
+      "Public roadmap updated monthly for internal customers.",
+      "Q4 review will be a binary: did we open the platform up, or not?"
+    ],
+    "cta": { "label": "Subscribe to the roadmap", "detail": "go/platform-roadmap" }
+  }
+}
